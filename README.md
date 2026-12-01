@@ -68,5 +68,15 @@ Summary: Minimum Spanning Tree (MST) connects all vertices of a weighted graph w
 
 Conclusion: The program successfully finds the Minimum Spanning Tree without creating cycles and displays the minimum total cost. It also measures execution time to evaluate the algorithm’s performance.
 
+practical 10
+Summary: Kruskal's Algorithm is used to find the Minimum Spanning Tree (MST) of a connected weighted graph by selecting edges with minimum weight without forming cycles.
+Conclusion: Kruskal's Algorithm efficiently connects all vertices with minimum total cost using sorting and cycle detection.
 
+practical 11
+Summary: The Floyd-Warshall Algorithm is used to find the shortest distances between all pairs of vertices in a weighted graph using Dynamic Programming.
+Conclusion: The algorithm calculates the shortest paths efficiently using three nested loops, with a time complexity of O(V³) and space complexity of O(V²).
+
+practical 12
+Summary: The Floyd-Warshall Algorithm is used to find the shortest distances between all pairs of vertices in a weighted graph using Dynamic Programming.
+Conclusion: The algorithm calculates the shortest paths efficiently using three nested loops, with a time complexity of O(V³) and space complexity of O(V²).
 
